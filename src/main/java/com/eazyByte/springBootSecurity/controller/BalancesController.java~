@@ -1,0 +1,11 @@
+package com.eazyByte.springBootSecurity.controller;
+
+import org.springframework.web.bind.annotation.GetMapping;
+
+public class BalancesController {
+
+    @GetMapping("/myBalance")
+    public String getBalanceDetails() {
+        return "Here is the balance details from DB";
+    }
+}
